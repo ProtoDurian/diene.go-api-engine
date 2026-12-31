@@ -3,7 +3,7 @@ module github.com/AtomiCloud/diene.go-api-engine
 go 1.26.0
 
 require (
-	github.com/AtomiCloud/diene.go-auth-engine v1.0.1
+	github.com/AtomiCloud/diene.go-auth-engine v1.1.0
 	github.com/AtomiCloud/diene.go-config v1.0.0
 	github.com/AtomiCloud/diene.go-errors-problems v1.0.0
 )
